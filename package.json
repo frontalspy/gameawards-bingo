@@ -1,0 +1,14 @@
+{
+  "name": "showcase-bingo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bingo card generator for gaming showcase events (The Game Awards, Nintendo Direct, Xbox, PlayStation, Summer Game Fest).",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^7.0.0"
+  }
+}
