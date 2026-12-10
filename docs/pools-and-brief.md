@@ -96,7 +96,6 @@ Replace "A The Witcher IV trailer is shown" and "The release date for The Witche
 - Disney announces a Star Wars game
 - Half-Life 3 is "confirmed" by a random tweet (meme)
 - GTA VI gets a new trailer
-- GTA VI is delayed again (meme)
 - Silksong DLC is announced
 - Bloodborne gets a remaster (not PC) (meme)
 - A new FromSoftware game is teased with a logo only (meme)

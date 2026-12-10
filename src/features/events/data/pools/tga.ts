@@ -148,7 +148,6 @@ export const tgaPool: Pool = {
     "The mystery “SOUL” tech is unveiled on stage",
     "The Witcher 3 “Songs of the Past” DLC is shown",
     "Half-Life 3 is “confirmed” by a random tweet",
-    "GTA VI is delayed again",
     "Bloodborne gets a remaster (not PC)",
     "A new FromSoftware game is teased with a logo only",
     "A Banjo-Kazooie revival is announced",
