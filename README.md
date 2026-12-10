@@ -5,6 +5,8 @@ Directs, Xbox showcases, PlayStation State of Play, Summer Game Fest, and a
 generic mode. Cards auto-generate from a mix of normal predictions and memes;
 mark squares as they happen during the show and race to a line.
 
+Live app: https://frontalspy.github.io/gameawards-bingo/
+
 Originally built as a Muse Space on 2026-12-10, exported here as a standalone
 repo project.
 
