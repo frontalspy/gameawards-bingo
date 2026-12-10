@@ -1,6 +1,6 @@
 {
   "$schema": "https://biomejs.dev/schemas/2.6.10/schema.json",
-  "formatter": { "indentStyle": "space", "indentWidth": 2 },
+  "formatter": { "indentStyle": "space", "indentWidth": 2, "lineEnding": "auto" },
   "javascript": {
     "formatter": { "quoteStyle": "double", "trailingCommas": "es5" }
   },

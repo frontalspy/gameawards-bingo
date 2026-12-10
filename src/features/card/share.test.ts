@@ -35,7 +35,12 @@ describe("share codes", () => {
       dealt.squares.map((s) => (s.kind === "free" ? "" : s.text))
     );
     const legacy = `SB1.${btoa(
-      JSON.stringify({ v: 1, e: "xbox", s: Array(25).fill("hi"), k: Array(25).fill(1) })
+      JSON.stringify({
+        v: 1,
+        e: "xbox",
+        s: Array(25).fill("hi"),
+        k: Array(25).fill(1),
+      })
     )}`;
     expect(decodeCard(legacy)?.k[3]).toBe(1);
   });
