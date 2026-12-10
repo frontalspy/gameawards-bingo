@@ -1,0 +1,16 @@
+.editor-preview {
+  margin-top: 0.75rem;
+  border: 2px dashed var(--rule);
+  min-height: 6rem;
+  display: grid;
+  place-items: center;
+  padding: 0.5rem;
+}
+.editor-preview img {
+  display: block;
+  max-width: 100%;
+  max-height: 14rem;
+}
+.editor-preview .empty-note {
+  margin: 0;
+}

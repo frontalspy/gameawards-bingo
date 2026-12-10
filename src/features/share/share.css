@@ -1,0 +1,8 @@
+.share-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+.share-actions .btn {
+  flex: 1 1 8rem;
+}

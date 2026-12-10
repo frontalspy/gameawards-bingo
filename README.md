@@ -10,11 +10,14 @@ repo project.
 
 ## Run it
 
-It's a single self-contained `index.html` — no build step required.
+React 19 + Vite + TypeScript, Biome, Vitest. Builds to a static folder with no backend.
 
 ```bash
-npm run dev        # Vite dev server with HMR
-# or just open index.html in a browser
+npm install
+npm run dev       # dev server
+npm run build     # typecheck + static site in dist/ (relative base: host it anywhere)
+npm test          # vitest
+npm run check     # biome
 ```
 
 ## Features
@@ -47,17 +50,22 @@ npm run dev        # Vite dev server with HMR
 ## Project layout
 
 ```
-index.html                  # the whole app (markup, styles, pools, logic)
-docs/pools-and-brief.md     # square pools, sources and the original build brief
-package.json                # Vite dev server (optional convenience)
+src/
+  components/        Toast, SiteHeader
+  features/
+    card/            state provider, card generation, line detection, share codes, storage, grid UI
+    events/          event presets, square pools (data/pools/), channel picker
+    pool/            custom squares panel, pool browser
+    share/           copy / load card codes and links
+    editor/          square editor dialog, image downscale
+    export/          PNG export
+  pages/             HomePage (layout only)
+docs/pools-and-brief.md   square pools, sources and the original build brief
 ```
 
 ## Editing the pools
 
-Square pools live in `index.html` — search for the preset pool definitions
-(each preset has `predictions` and `memes` arrays). Add a string to the right
-array and it joins the deal. The Game Awards pool sources and the
-confirmed/rumour additions are documented in `docs/pools-and-brief.md`.
+Each event has `predictions` and `memes` arrays in `src/features/events/data/pools/<event>.ts`. Add a string and it joins the deal.
 
 ## Ideas / roadmap
 

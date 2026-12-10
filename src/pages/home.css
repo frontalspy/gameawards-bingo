@@ -1,0 +1,36 @@
+main {
+  margin-top: 1.5rem;
+}
+.masthead-side {
+  display: grid;
+  gap: 1rem;
+  flex: 0 1 22rem;
+}
+.below {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  align-items: stretch;
+  margin-top: 1.5rem;
+}
+.below .panel + details.pool,
+.below .panel,
+.below details.pool {
+  margin: 0;
+}
+.site-footer {
+  margin-top: 3rem;
+  padding-top: 1rem;
+  border-top: 2px dashed var(--rule);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem 2rem;
+  color: var(--text-faint);
+  font-size: 0.9rem;
+}
+@media (max-width: 900px) {
+  .below {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

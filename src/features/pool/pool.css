@@ -1,0 +1,78 @@
+.add-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+.add-row input[type="text"] {
+  grid-column: 1 / -1;
+}
+.add-row select {
+  width: 100%;
+}
+.add-row label {
+  grid-column: 1 / -1;
+}
+.custom-list {
+  list-style: none;
+  margin: 0.5rem 0;
+  padding: 0;
+}
+.custom-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.4rem 0;
+  border-top: 1px solid var(--rule);
+}
+.custom-list .grow {
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+.custom-list .del-btn {
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  border: 2px solid var(--rule);
+  border-radius: 0;
+  background: transparent;
+  color: var(--text-dim);
+  font: 700 1.2rem / 1 var(--mono);
+  cursor: pointer;
+}
+.custom-list .del-btn:hover {
+  border-color: var(--accent);
+  color: var(--text);
+}
+.pool-body h3 {
+  font-size: 1rem;
+  margin: 1rem 0 0.4rem;
+}
+.pool-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.pool-list li {
+  padding: 0.25rem 0 0.25rem 0.6rem;
+  border-left: 4px solid transparent;
+  font-size: 0.9rem;
+}
+.pool-list li.on-card {
+  border-left-color: var(--accent);
+  color: var(--text);
+}
+.pool-list .tag {
+  margin-right: 0.5rem;
+  color: var(--accent);
+}
+.custom-pool {
+  margin-bottom: 1.25rem;
+}
+.custom-pool .count {
+  font-family: var(--mono);
+  font-size: 0.9rem;
+  color: var(--accent);
+}
+.add-row {
+  max-width: 40rem;
+}

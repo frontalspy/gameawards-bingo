@@ -1,14 +1,36 @@
 {
   "name": "showcase-bingo",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "private": true,
-  "description": "Bingo card generator for gaming showcase events (The Game Awards, Nintendo Direct, Xbox, PlayStation, Summer Game Fest).",
+  "description": "Bingo card generator for gaming showcase events. Static React + Vite site.",
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "preview": "vite preview"
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "lint": "biome lint ./src",
+    "format": "biome format --write ./src",
+    "check": "biome check ./src"
+  },
+  "dependencies": {
+    "@fontsource/barlow-semi-condensed": "^5.3.1",
+    "@fontsource/big-shoulders-display": "^5.3.1",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "vite": "^7.0.0"
+    "@biomejs/biome": "^2.6.10",
+    "@testing-library/jest-dom": "^8.0.0",
+    "@testing-library/react": "^16.3.3",
+    "@testing-library/user-event": "^14.6.15",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "jsdom": "^29.1.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
   }
 }
