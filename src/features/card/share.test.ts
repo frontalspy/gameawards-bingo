@@ -27,6 +27,19 @@ describe("share codes", () => {
     expect(card.marked.filter(Boolean)).toHaveLength(1);
   });
 
+  it("keeps pool cards short and still decodes legacy v1 codes", () => {
+    const code = encodeCard({ event: "xbox", squares: dealt.squares });
+    expect(code.length).toBeLessThan(150);
+    const back = decodeCard(code);
+    expect(back?.s.map((t, i) => (i === FREE_INDEX ? "" : t))).toEqual(
+      dealt.squares.map((s) => (s.kind === "free" ? "" : s.text))
+    );
+    const legacy = `SB1.${btoa(
+      JSON.stringify({ v: 1, e: "xbox", s: Array(25).fill("hi"), k: Array(25).fill(1) })
+    )}`;
+    expect(decodeCard(legacy)?.k[3]).toBe(1);
+  });
+
   it("finds a code inside a pasted message or a ?card= link", () => {
     const code = encodeCard({ event: "xbox", squares: dealt.squares });
     expect(decodeCard(`here you go: ${code} enjoy`)).not.toBeNull();
