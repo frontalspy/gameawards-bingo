@@ -157,5 +157,9 @@ export const tgaPool: Pool = {
     "Geoff's “one more thing” is a gacha game",
     "A presenter reads the wrong winner",
     "Someone's acceptance speech becomes a meme by morning",
+    "A sponsor segment interrupts the show",
+    "A fast-food brand collabs with a game",
+    "Injustice 3 is announced",
+    "The KOTOR remake trailer ends with Xbox Game Pass branding",
   ],
 };
