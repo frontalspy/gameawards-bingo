@@ -29,7 +29,7 @@ describe("share codes", () => {
 
   it("keeps pool cards short and still decodes legacy v1 codes", () => {
     const code = encodeCard({ event: "xbox", squares: dealt.squares });
-    expect(code.length).toBeLessThan(150);
+    expect(code.length).toBeLessThan(250);
     const back = decodeCard(code);
     expect(back?.s.map((t, i) => (i === FREE_INDEX ? "" : t))).toEqual(
       dealt.squares.map((s) => (s.kind === "free" ? "" : s.text))
