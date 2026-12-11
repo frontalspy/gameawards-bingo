@@ -14,7 +14,7 @@ A "World Premiere" card appears; A brand-new IP is announced; A CGI trailer show
 A celebrity mispronounces a game title; A scripted joke gets awkward; A speech lasts over five minutes; A speech mentions industry layoffs; A stage microphone stops working; A strange mascot appears on stage; A winner speaks for under 15 seconds; Bloodborne for PC is announced; Flute Guy performs at the show; Gabe Newell appears on stage; Geoff announces a hardware giveaway during the ceremony; Geoff mentions his friend Kojima; Geoff says "World Premiere"; Music cuts off an acceptance speech; Someone calls Geoff "Dorito Pope"; Someone cries while accepting an award; Someone swears live on air; The broadcast has a technical glitch; The Muppets make an appearance; There is an awkward silence; "Please wrap it up" appears.
 
 ### Extra Game Awards entries (blend in)
-Predictions: Orchestra medley of the GOTY nominees; A winner isn't in the building; Players' Voice winner upsets social media; An indie wins a major category; A game announced tonight wins an award next year (meta); Esports award announced in a speedrun segment; A beloved studio reveals a brand-new game; A sequel 10+ years in the making is announced.
+Predictions: Orchestra medley of the GOTY nominees; A winner isn't in the building; Players' Voice winner upsets social media; An indie wins a major category; A game announced last Game Awards wins an award (meta); Esports award announced in a speedrun segment; A beloved studio reveals a brand-new game; A sequel 10+ years in the making is announced.
 Memes: Geoff's jacket becomes the discourse; Chat spams ROBBED; A winner thanks their cat; Kojima's trailer is just a man walking; "World Premiere" for a DLC skin; The orchestra plays someone off and they keep talking; Half-Life 3 joke lands flat; Someone in chat asks about Silksong DLC; Award goes to a game nobody in chat played; Geoff teases a reveal for a week and it's a mobile game.
 
 ## Generic showcase pool (used by all presets as filler)
@@ -64,12 +64,10 @@ Sources checked 2026-12-10: GameSpark day-before roundup (https://en.gamespark.j
 
 ### Confirmed appearances to add
 - Spyro: A Realm Beyond gets new details
-- A Tomb Raider: Legacy of Atlantis trailer is shown
 - Atomic Heart: The CUBE world premiere trailer
 - EXODUS returns with a new trailer
 - NAKWON: Last Paradise announces playtest dates
 - A Guild Wars 2 trailer — and it's still not Guild Wars 3
-- Warframe trailer plays (Twitch Drops: free Caliban + slot)
 - The Music of GTA VI live performance
 - Persona 30th anniversary performance
 - The mystery "SOUL" tech is unveiled on stage (meme — teased as first-of-its-kind tech, details unknown)
@@ -96,13 +94,9 @@ Replace "A The Witcher IV trailer is shown" and "The release date for The Witche
 - Disney announces a Star Wars game
 - Half-Life 3 is "confirmed" by a random tweet (meme)
 - GTA VI gets a new trailer
-- Silksong DLC is announced
 - Bloodborne gets a remaster (not PC) (meme)
 - A new FromSoftware game is teased with a logo only (meme)
-- Insomniac's Wolverine gameplay is shown
 - God of War's next saga is teased
-- Fable gets a release date
-- Gears of War: E-Day gets a release date
 - Fallout 5 is teased
 - A Banjo-Kazooie revival is announced (meme)
 - Mother 3 localisation is announced (meme)
@@ -110,12 +104,16 @@ Replace "A The Witcher IV trailer is shown" and "The release date for The Witche
 - Final Fantasy IX remake is announced
 - Mass Effect 5 is teased
 - A new BioShock game is announced
-- Valve announces new hardware
 - Steam Deck 2 is announced (meme)
 - Nintendo shadow-drops a game during the show
 - Pokemon Gen 10 is teased
-- Clair Obscur: Expedition 33 wins GOTY
 - An indie game wins GOTY
+- Phantom Blade Zero wins an award
+- 007 First Light wins an award
+- Resident Evil Requiem wins an award
+- Control Resonant wins an award
+- A Roblox game is shown during the show
+- Guilty Gear -Strive- gets new content
 - GTA VI wins GOTY (already in pool via gamedle — keep, do not duplicate)
 - Geoff's "one more thing" is a gacha game (meme)
 - A presenter reads the wrong winner (meme)
