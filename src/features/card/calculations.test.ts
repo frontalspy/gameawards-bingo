@@ -75,7 +75,7 @@ describe("pools", () => {
   });
 
   it("every event has a pool, generic has none of its own", () => {
-    expect(EVENTS.tga.pool.predictions.length).toBe(107);
+    expect(EVENTS.tga.pool.predictions.length).toBe(105);
     expect(EVENTS.generic.pool.predictions).toHaveLength(0);
   });
 });

@@ -85,7 +85,6 @@ Replace "A The Witcher IV trailer is shown" and "The release date for The Witche
 ### Rumour squares to add (rumour-mill, worded as bingo squares)
 - A Judas trailer is shown
 - OD: KNOCK footage is shown
-- Persona 4 Revival gets a release date
 - Final Fantasy XVII is teased
 - The Star Wars: Knights of the Old Republic remake resurfaces
 - A BioShock collection is announced
@@ -93,7 +92,6 @@ Replace "A The Witcher IV trailer is shown" and "The release date for The Witche
 - Kingdom Hearts IV gets a release window
 - Disney announces a Star Wars game
 - Half-Life 3 is "confirmed" by a random tweet (meme)
-- GTA VI gets a new trailer
 - Bloodborne gets a remaster (not PC) (meme)
 - A new FromSoftware game is teased with a logo only (meme)
 - God of War's next saga is teased
