@@ -86,6 +86,8 @@ Replace "A The Witcher IV trailer is shown" and "The release date for The Witche
 - A Judas trailer is shown
 - OD: KNOCK footage is shown
 - Final Fantasy XVII is teased
+- Final Fantasy XVII gets a 2028 release window
+- Final Fantasy XVII is revealed with action-focused combat
 - The Star Wars: Knights of the Old Republic remake resurfaces
 - A BioShock collection is announced
 - GHOSTLIGHTS is revealed
@@ -100,7 +102,6 @@ Replace "A The Witcher IV trailer is shown" and "The release date for The Witche
 - Mother 3 localisation is announced (meme)
 - A Chrono Trigger remake is announced
 - Final Fantasy IX remake is announced
-- Mass Effect 5 is teased
 - A new BioShock game is announced
 - Steam Deck 2 is announced (meme)
 - Nintendo shadow-drops a game during the show
